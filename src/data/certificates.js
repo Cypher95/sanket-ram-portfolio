@@ -1,0 +1,38 @@
+export const certificatesData = [
+  {
+    id: 'generative-ai-mastermind',
+    title: 'Certificate of Completion',
+    program: 'Generative AI-Mastermind',
+    organization: 'Outskill',
+    imagePath: '/certificates/generative-ai-mastermind.png',
+    pdfPath: '/certificates-pdf/generative-ai.pdf',
+    date: null,
+  },
+  {
+    id: 'yuva-ai-for-all',
+    title: 'Certificate of Completion',
+    program: 'YUVA AI for All',
+    organization: 'IndiaAI / TCS iON',
+    imagePath: '/certificates/yuva-ai-for-all.png',
+    pdfPath: '/certificates-pdf/yuva-ai.pdf',
+    date: '17 Dec 2026',
+  },
+  {
+    id: 'python-internship',
+    title: 'Certificate of Internship',
+    program: 'Python 3.4.3 Internship',
+    organization: 'EduPyramids / SINE, IIT Bombay',
+    imagePath: '/certificates/python-internship-edupyramids.png',
+    pdfPath: '/certificates-pdf/python-internship.pdf',
+    date: '31 October 2025',
+  },
+  {
+    id: 'angular-internship',
+    title: 'Internship Certificate',
+    program: 'Front End Web Development Using Angular',
+    organization: 'TCR Innovation',
+    imagePath: '/certificates/front-end-web-development-angular-internship.png',
+    pdfPath: '/certificates-pdf/angular-internship.pdf',
+    date: '1st March 2024 – 15 June 2024',
+  },
+]

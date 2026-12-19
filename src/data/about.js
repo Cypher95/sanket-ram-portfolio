@@ -1,0 +1,82 @@
+export const aboutData = {
+  heading: 'BEHIND THE CODE.',
+  subheading: 'Sanket Ram.',
+  introduction: [
+    "I'm a Computer Applications postgraduate passionate about frontend development, modern web technologies and AI-powered applications.",
+    'I enjoy creating responsive, interactive web applications using React.js, JavaScript and modern development tools. I also explore Node.js and MongoDB while building practical projects.',
+    'I use AI-assisted development tools such as OpenAI ChatGPT and GitHub Copilot to improve productivity, understand code, debug issues and accelerate development while continuously strengthening my own programming skills.',
+  ],
+  profileCards: [
+    {
+      id: 'role',
+      label: 'Professional Title',
+      value: 'Frontend Developer',
+      detail: 'Aspiring MERN Stack Developer',
+      icon: 'code',
+    },
+    {
+      id: 'education',
+      label: 'Education',
+      value: 'BCA + MCA',
+      detail: 'Computer Applications',
+      icon: 'graduation',
+    },
+    {
+      id: 'location',
+      label: 'Location',
+      value: 'Thane, Maharashtra',
+      detail: 'India',
+      icon: 'location',
+    },
+    {
+      id: 'focus',
+      label: 'Development Focus',
+      value: 'Frontend Development',
+      detail: 'React.js & Modern JavaScript',
+      icon: 'target',
+    },
+  ],
+  education: [
+    {
+      id: 'bca',
+      degree: 'Bachelor of Computer Applications',
+      shortDegree: 'BCA',
+      completionStatus: 'Completed 2024',
+      resultStatus: 'CGPA: 6.99',
+      detail: 'Computer Applications',
+    },
+    {
+      id: 'mca',
+      degree: 'Master of Computer Applications',
+      shortDegree: 'MCA',
+      completionStatus: 'Year: 2026',
+      resultStatus: 'Overall result pending',
+      detail: 'Computer Applications',
+      latestSemester: {
+        label: 'Latest semester performance',
+        sgpa: 'SGPA: 8.00',
+        marks: '286 / 400',
+      },
+    },
+  ],
+  experience: [
+    {
+      id: 'tcr-innovation',
+      organization: 'TCR Innovation',
+      role: 'Angular JS Internship',
+      startDate: '05 March 2024',
+      endDate: '20 May 2024',
+      startDateTime: '2024-03-05',
+      endDateTime: '2024-05-20',
+    },
+    {
+      id: 'edupyramids',
+      organization: 'EduPyramids / SINE IIT Bombay',
+      role: 'Python Internship',
+      startDate: '14 August 2025',
+      endDate: '14 October 2025',
+      startDateTime: '2025-08-14',
+      endDateTime: '2025-10-14',
+    },
+  ],
+}
