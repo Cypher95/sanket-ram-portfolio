@@ -9,6 +9,7 @@ function ResumeDownload({
 }) {
   const isViewAction = action === 'view'
   const isOpenAction = action === 'open'
+  const isDownloadAction = action === 'download'
 
   const handleClick = (event) => {
     if (isOpenAction) {
@@ -22,7 +23,7 @@ function ResumeDownload({
     <a
       className={className}
       href={contactData.resumePath}
-      download={isViewAction ? undefined : 'Sanket-Ram-Resume.pdf'}
+      download={isDownloadAction ? 'Sanket-Ram-Resume.pdf' : undefined}
       target={isViewAction ? '_blank' : undefined}
       rel={isViewAction ? 'noreferrer' : undefined}
       onClick={handleClick}
