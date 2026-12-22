@@ -119,7 +119,7 @@ function ProjectCard({ project, index }) {
                 rel="noreferrer"
               >
                 <ExternalLink size={15} aria-hidden="true" />
-                Live Demo
+                {project.liveLabel || 'Live Demo'}
               </a>
             )}
           </div>

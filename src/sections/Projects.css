@@ -87,6 +87,38 @@
   object-position: center;
 }
 
+.project-preview-spendly.has-image {
+  height: clamp(240px, 28vw, 340px);
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  background: #08080e;
+}
+
+.project-preview-spendly .project-preview-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.project-preview-quiz.has-image {
+  height: clamp(240px, 28vw, 340px);
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  background: #08080e;
+}
+
+.project-preview-quiz .project-preview-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
 .project-preview::after {
   position: absolute;
   inset: 0;
